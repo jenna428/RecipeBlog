@@ -1,0 +1,6 @@
+@RecipeBlog_HostAddress = http://localhost:5219
+
+GET {{RecipeBlog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
