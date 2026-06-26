@@ -1,0 +1,17 @@
+<div>
+    <h1 class="text-center mt-3 mb-3">Lixeira</h1>
+    
+    <div class="p-2 d-flex gap-3">
+        <form (ngSubmit)="submit()" class="formSearch ps-2" role="search">
+                <div class="search d-flex rounded">
+                    <input class="border-0 m-2 col" formControlName="search" type="search" placeholder="Busca" aria-label="Search">
+                    <button class="border-0 bg-white rounded" type="submit">
+                        <mat-icon>
+                            search
+                        </mat-icon>
+                    </button>
+                </div>
+        </form>
+    </div>
+    <app-recipe-grid></app-recipe-grid>
+</div>

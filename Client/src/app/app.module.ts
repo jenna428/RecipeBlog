@@ -11,6 +11,11 @@ import { HomeComponent } from './components/home/home.component';
 import { MatIconModule } from '@angular/material/icon';
 import {MatButtonModule} from '@angular/material/button';
 import {MatDividerModule} from '@angular/material/divider';
+import { RecipesComponent } from './components/recipes/recipes.component';
+import { RecipeGridComponent } from './components/recipe-grid/recipe-grid.component';
+import {MatCardModule} from '@angular/material/card';
+import {MatGridListModule} from '@angular/material/grid-list';
+import { TrashComponent } from './components/trash/trash.component';
 
 @NgModule({
   declarations: [
@@ -18,13 +23,18 @@ import {MatDividerModule} from '@angular/material/divider';
     LayoutComponent,
     TopBarComponent,
     HomeComponent,
+    RecipesComponent,
+    RecipeGridComponent,
+    TrashComponent,
   ],
   imports: [
     BrowserModule,
     RouterOutlet,
     MatIconModule,
     MatButtonModule,
-    MatDividerModule
+    MatDividerModule,
+    MatCardModule,
+    MatGridListModule
   ],
   providers: [
     provideRouter(routes),
