@@ -11,7 +11,7 @@ using RecipeBlog.Entities;
 namespace RecipeBlog.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260624022020_AddRecipe")]
+    [Migration("20260626015752_AddRecipe")]
     partial class AddRecipe
     {
         /// <inheritdoc />
@@ -67,7 +67,7 @@ namespace RecipeBlog.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Recipe");
+                    b.ToTable("Recipes");
                 });
 
             modelBuilder.Entity("RecipeBlog.Entities.Ingredient", b =>

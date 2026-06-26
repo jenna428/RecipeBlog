@@ -10,12 +10,15 @@ namespace RecipeBlog.Entities {
             base.OnModelCreating(modelBuilder);
             
             modelBuilder.Entity<Ingredient>().HasOne(i => i.Recipe).WithMany(r => r.Ingredients).HasForeignKey(i => i.RecipeId).OnDelete(DeleteBehavior.Cascade);
-            // TODO: Adicionar autoIncluded
+            modelBuilder.Entity<Recipe>()
+                .Navigation(r => r.Ingredients)
+                .AutoInclude();
+
         }
 
         public DbSet<Ingredient> Ingredients { get; set; }
 
-        // TODO: Adicinar o DBSet do Recipe
-    
+        public DbSet<Recipe> Recipes { get; set; }
+
     }
 }

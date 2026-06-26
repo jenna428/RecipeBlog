@@ -19,7 +19,7 @@ namespace RecipeBlog.Migrations
                 defaultValue: new Guid("00000000-0000-0000-0000-000000000000"));
 
             migrationBuilder.CreateTable(
-                name: "Recipe",
+                name: "Recipes",
                 columns: table => new
                 {
                     Id = table.Column<Guid>(type: "TEXT", nullable: false),
@@ -29,7 +29,7 @@ namespace RecipeBlog.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_Recipe", x => x.Id);
+                    table.PrimaryKey("PK_Recipes", x => x.Id);
                 });
 
             migrationBuilder.CreateIndex(
@@ -38,10 +38,10 @@ namespace RecipeBlog.Migrations
                 column: "RecipeId");
 
             migrationBuilder.AddForeignKey(
-                name: "FK_Ingredients_Recipe_RecipeId",
+                name: "FK_Ingredients_Recipes_RecipeId",
                 table: "Ingredients",
                 column: "RecipeId",
-                principalTable: "Recipe",
+                principalTable: "Recipes",
                 principalColumn: "Id",
                 onDelete: ReferentialAction.Cascade);
         }
@@ -50,11 +50,11 @@ namespace RecipeBlog.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropForeignKey(
-                name: "FK_Ingredients_Recipe_RecipeId",
+                name: "FK_Ingredients_Recipes_RecipeId",
                 table: "Ingredients");
 
             migrationBuilder.DropTable(
-                name: "Recipe");
+                name: "Recipes");
 
             migrationBuilder.DropIndex(
                 name: "IX_Ingredients_RecipeId",
