@@ -1,22 +1,23 @@
 <div>
-    <h1 class="text-center mt-3 mb-3">Receitas</h1>
-    
-    <div class="p-2 d-flex gap-3">
-        <form (ngSubmit)="submit()" class="formSearch ps-2" role="search">
-                <div class="search d-flex rounded">
-                    <input class="border-0 m-2 col" formControlName="search" type="search" placeholder="Busca" aria-label="Search">
-                    <button class="border-0 bg-white rounded" type="submit">
-                        <mat-icon>
-                            search
-                        </mat-icon>
-                    </button>
-                </div>
-        </form>
-        <div>
-            <button mat-icon-button>
-            <mat-icon>filter_list</mat-icon>
-            </button>
-        </div>
+    <div class="m-5 d-flex gap-3">
+        <mat-icon>arrow_back_ios</mat-icon>
+        <h1 class="text-start">Receitas</h1>
     </div>
-    <app-recipe-grid></app-recipe-grid>
+    
+    <div class="mx-5 px-5 d-flex gap-3">
+        <form [formGroup]="formSearch" (ngSubmit)="submit()" class="formSearch ps-2" role="search">
+            <div class="search d-flex rounded">
+                <input class="border-0 m-2 col" formControlName="search" type="search" placeholder="Busca" aria-label="Search">
+                <button class="border-0 bg-white rounded" type="submit">
+                    <mat-icon>
+                        search
+                    </mat-icon>
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div class="mt-3 mx-auto col-11">
+        <app-recipe-grid></app-recipe-grid>
+    </div>
 </div>

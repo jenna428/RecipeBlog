@@ -4,6 +4,7 @@ import { RecipesComponent as RecipesComponent } from './components/recipes/recip
 import { TrashComponent } from './components/trash/trash.component';
 import { CreateRecipeComponent } from './components/create-recipe/create-recipe.component';
 import { UpdateRecipeComponent } from './components/update-recipe/update-recipe.component';
+import { RecipePageComponent } from './components/recipe-page/recipe-page.component';
 
 export const routes: Routes = [
     {
@@ -40,5 +41,9 @@ export const routes: Routes = [
     {
         path: 'recipes',
         component: RecipesComponent
+    },
+    {
+        path: 'recipe',
+        component: RecipePageComponent
     }
 ];

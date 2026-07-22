@@ -1,0 +1,35 @@
+@use '@angular/material' as mat;
+@use '../../../theme' as theme;
+
+.pag{
+    min-height: 100vh;
+    background-image: url('../../../assets/imgs/background.jpg');
+    background-size: 129px 128px;
+    background-repeat: repeat;
+}
+
+.pag2{
+    background-color: mat.get-color-from-palette(theme.$primary-palette, 50);
+    min-height: 100vh;
+    width: 75vw;
+}
+
+.recipe{
+    background-color: mat.get-color-from-palette(theme.$primary-palette, 100);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1{
+    color: mat.get-color-from-palette(theme.$primary-palette, A700);
+}
+
+li, p {
+    font-family: 'Edu VIC WA NT Hand';
+    font-size: 1em;
+    color: mat.get-color-from-palette(theme.$primary-palette, A700);
+}
+
+mat-icon.arrow{
+  color: mat.get-color-from-palette(theme.$primary-palette, A700);
+}

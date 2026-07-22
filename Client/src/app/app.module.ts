@@ -27,6 +27,7 @@ import { RecipeCategoryPipe } from './pipes/recipe-category.pipe';
 import { UpdateRecipeComponent } from './components/update-recipe/update-recipe.component';
 import { MatPaginatorModule } from '@angular/material/paginator';
 import { MatTableModule } from '@angular/material/table';
+import { RecipePageComponent } from './components/recipe-page/recipe-page.component';
 
 @NgModule({
   declarations: [
@@ -41,6 +42,7 @@ import { MatTableModule } from '@angular/material/table';
     FormRecipeComponent,
     RecipeCategoryPipe,
     UpdateRecipeComponent,
+    RecipePageComponent,
   ],
   imports: [
     BrowserModule,
