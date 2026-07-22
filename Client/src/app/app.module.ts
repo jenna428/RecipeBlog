@@ -16,6 +16,17 @@ import { RecipeGridComponent } from './components/recipe-grid/recipe-grid.compon
 import {MatCardModule} from '@angular/material/card';
 import {MatGridListModule} from '@angular/material/grid-list';
 import { TrashComponent } from './components/trash/trash.component';
+import { CreateRecipeComponent } from './components/create-recipe/create-recipe.component';
+import { FormRecipeComponent } from './components/form-recipe/form-recipe.component';
+import {MatFormFieldModule} from '@angular/material/form-field';
+import { MatNativeDateModule } from '@angular/material/core';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { MatInputModule } from '@angular/material/input';
+import { MatSelectModule } from '@angular/material/select';
+import { RecipeCategoryPipe } from './pipes/recipe-category.pipe';
+import { UpdateRecipeComponent } from './components/update-recipe/update-recipe.component';
+import { MatPaginatorModule } from '@angular/material/paginator';
+import { MatTableModule } from '@angular/material/table';
 
 @NgModule({
   declarations: [
@@ -26,6 +37,10 @@ import { TrashComponent } from './components/trash/trash.component';
     RecipesComponent,
     RecipeGridComponent,
     TrashComponent,
+    CreateRecipeComponent,
+    FormRecipeComponent,
+    RecipeCategoryPipe,
+    UpdateRecipeComponent,
   ],
   imports: [
     BrowserModule,
@@ -34,7 +49,14 @@ import { TrashComponent } from './components/trash/trash.component';
     MatButtonModule,
     MatDividerModule,
     MatCardModule,
-    MatGridListModule
+    MatGridListModule,
+    MatFormFieldModule,
+    FormsModule,
+    ReactiveFormsModule,
+    MatInputModule,
+    MatSelectModule,
+    MatPaginatorModule,
+    MatTableModule
   ],
   providers: [
     provideRouter(routes),

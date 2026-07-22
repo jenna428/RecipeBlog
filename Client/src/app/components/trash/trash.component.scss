@@ -1,0 +1,14 @@
+@use '@angular/material' as mat;
+@use '../../../theme' as theme;
+
+.access{
+    color: mat.get-color-from-palette(theme.$secondary-palette, A700);
+}
+
+.restore{
+    color: mat.get-color-from-palette(theme.$secondary-palette, 800);
+}
+
+.delete{
+    color: mat.get-color-from-palette(theme.$primary-palette, 300);
+}

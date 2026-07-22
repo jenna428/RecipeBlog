@@ -4,15 +4,16 @@
 .top-bar{
     background-color: mat.get-color-from-palette(theme.$primary-palette, A400);
     width: 100%;
-    height: 30px;
+    height: 50px;
 }
 
 span{
     font-family: 'Cause';
-    font-weight: 500;
-    font-size: 1.2em;
+    font-weight: 600;
+    font-size: 1.5em;
+    color: mat.get-color-from-palette(theme.$primary-palette, 900);
 }
 
-.title{
-    color: mat.get-color-from-palette(theme.$primary-palette, A700);
+mat-icon{
+    color: mat.get-color-from-palette(theme.$primary-palette, A200);
 }

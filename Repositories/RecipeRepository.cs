@@ -31,5 +31,4 @@ namespace RecipeBlog.Repositories {
             await dbContext.SaveChangesAsync();
         }
     }
-    }
 }
