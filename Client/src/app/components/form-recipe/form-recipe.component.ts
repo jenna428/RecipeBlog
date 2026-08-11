@@ -1,5 +1,5 @@
 import { Component, Input, OnInit } from '@angular/core';
-import { FormBuilder, FormGroup } from '@angular/forms';
+import { FormArray, FormBuilder, FormControl, FormGroup } from '@angular/forms';
 import { UnitMeasurementType } from '../../enums/unit-measurement-type.enum';
 import { RecipeCategory } from '../../enums/recipe-category.enum';
 
@@ -22,21 +22,44 @@ export class FormRecipeComponent implements OnInit {
   button: string;
 
   @Input() action: string = '';
+  
+  get ingredientsForm(): FormArray {
+    return this.form.get('ingredients') as FormArray;
+  }
 
+  get ingredientsGroups() {
+    return this.ingredientsForm.controls as FormGroup[];
+  }
+ 
   ngOnInit(): void {
     this.form = this.fb.group({
       title: [''],
       category: [''],
       description: [''],
       portions: [''],
-      ingName: [''],
+      ingredients: this.fb.array([]),
+    });
+
+    this.addIngredient();
+  }
+
+  addIngredient() {
+    const ingredientForm = this.fb.group({
+      name: [''],
       quantity: [''],
       unitMeasurement: [''],
+    })
 
-    });
+    this.ingredientsForm.push(ingredientForm);
+  }
+
+  removeIngredient(index: number) {
+    this.ingredientsForm.removeAt(index);
   }
 
   submit(){
+
+
     if(this.action == 'create'){
 
     }
@@ -44,9 +67,5 @@ export class FormRecipeComponent implements OnInit {
     if(this.action == 'update'){
 
     }
-  }
-
-  addIngredient(){
-
   }
 }
